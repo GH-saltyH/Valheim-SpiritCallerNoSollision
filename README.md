@@ -1,7 +1,7 @@
 # SpiritCallerNoCollision
-<img width="740" alt="image" src="https://github.com/user-attachments/assets/70a6f3b3-3041-4a9d-822b-e8e4e69b5bd0" />
-
 Author: **saltyH** · Version: **1.0.0** · Valheim Deep North / Spirit Caller
+
+<img width="740" alt="image" src="https://github.com/user-attachments/assets/70a6f3b3-3041-4a9d-822b-e8e4e69b5bd0" />
 
 Lightweight **client-side** BepInEx plugin. Disables physical body collisions **only** between players and the four Spirit Caller creatures:
 `Bjorn_spiritcaller`, `Moose_spiritcaller`, `Wolf_spiritcaller`, `Boar_spiritcaller`.
